@@ -23,8 +23,7 @@
     "prepublishOnly": "vp run build"
   },
   "dependencies": {
-    "@cli42/lib": "catalog:",
-    "mermaid": "catalog:"
+    "@cli42/lib": "catalog:"
   },
   "devDependencies": {
     "@types/node": "catalog:",

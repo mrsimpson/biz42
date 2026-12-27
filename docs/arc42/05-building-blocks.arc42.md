@@ -216,11 +216,10 @@ requires: if-reference-index, if-mermaid-syntax, if-workspace-paths
 
 ### Mermaid Syntax
 
-A Node-compatible syntax check for Mermaid diagrams around the upstream `mermaid` npm package,
-shared with arc42 through `@cli42/lib/mermaid`. `@biz42/core` only declares which Mermaid grammar
-checks each biz42 notation (SIPOC, turtle and strategy maps are flowcharts); Mermaid itself stays a
-runtime dependency loaded on demand, so the browser-oriented Mermaid runtime is not bundled into
-`@biz42/core`. The Validator reports a syntax error under the rule of the diagram's kind (E012
+A Node-compatible syntax check for Mermaid diagrams, shared with arc42 through `@cli42/lib/mermaid`.
+`@biz42/core` only declares which Mermaid grammar checks each biz42 notation (SIPOC, turtle and
+strategy maps are flowcharts). `@cli42/lib` brings Mermaid itself and fixes its version; the CLI
+loads it only when there are diagrams to check. The Validator reports a syntax error under the rule of the diagram's kind (E012
 SIPOC, E013 turtle, E014 strategy map) or E010 for plain Mermaid diagrams.
 
 ```arc42
