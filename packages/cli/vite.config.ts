@@ -4,7 +4,7 @@ export default defineConfig({
   pack: {
     entry: "src/cli.ts",
     dts: false,
-    clean: ["dist/cli.mjs"],
+    clean: ["dist/*.mjs"],
     deps: {
       onlyBundle: false,
       alwaysBundle: ["@biz42/core", "@biz42/web", "@biz42/workspace-fs", "@cli42/lib"],
